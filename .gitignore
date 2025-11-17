@@ -41,6 +41,6 @@ bin/
 
 ### Mac OS ###
 .DS_Store
-/src/test/resources/tenants/testdata/aetna/yy/temp_data/
-/src/test/resources/tenants/testdata/automation.sbi/yy/temp_data/
-/src/test/resources/tenants/testdata/centene/yy/temp_data/
+/src/test/resources/tenants/testdata/tenant1/yy/temp_data/
+/src/test/resources/tenants/testdata/tenant3/yy/temp_data/
+/src/test/resources/tenants/testdata/tenant2/yy/temp_data/
