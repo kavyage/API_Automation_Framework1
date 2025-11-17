@@ -1,0 +1,51 @@
+{
+  "testConnection": {
+    "payload": {
+      "version": 1,
+      "createdBy": "System User",
+      "modifiedBy": "System User",
+      "deleted": false,
+      "wellKnownUri": "",
+      "authUri": "",
+      "tokenUri": "uri",
+      "clientId": "xxxxx",
+      "clientSecret": "xxxxxx",
+      "timeoutInSecs": 5,
+      "maxAttempts": 3,
+      "status": "Reviewed",
+      "xxApiUri": "uri",
+      "macroValues": {
+        "##MI##": ""
+      }
+    },
+    "expected": {
+      "status": "200",
+      "message": "xx API test result",
+      "success": true
+    }
+  },
+  "getMacros": {
+    "expected": [
+      "##MI##",
+      "##DS##",
+      "##S##"
+    ]
+  },
+  "expectedConfiguration": {
+    "status": "200",
+    "message": "xx API configuration saved successfully",
+    "success": true,
+    "value": {
+      "createdBy": "System User",
+      "modifiedBy": "xxAutomation Admin",
+      "deleted": false,
+      "wellKnownUri": "",
+      "authUri": "",
+      "tokenUri": "uri",
+      "xxApiUri": "uri",
+      "clientId": "xxxx",
+      "clientSecret": "xxxxxxxx",
+      "status": "Reviewed"
+    }
+  }
+}

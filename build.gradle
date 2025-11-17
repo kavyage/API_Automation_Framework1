@@ -1,0 +1,85 @@
+plugins {
+    id 'java'
+    id("net.serenity-bdd.serenity-gradle-plugin") version "4.2.16"
+}
+
+apply plugin: 'java'
+
+group = 'Service-Tests'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-core
+    implementation 'net.serenity-bdd:serenity-core:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-rest-assured
+    implementation 'net.serenity-bdd:serenity-rest-assured:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-cucumber
+    implementation 'net.serenity-bdd:serenity-cucumber:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-junit
+    implementation 'net.serenity-bdd:serenity-junit:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-reports
+    implementation 'net.serenity-bdd:serenity-reports:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-model
+    implementation 'net.serenity-bdd:serenity-model:4.2.17'
+
+    // https://mvnrepository.com/artifact/net.serenity-bdd/serenity-screenplay
+    implementation 'net.serenity-bdd:serenity-screenplay:4.2.17'
+
+    // https://mvnrepository.com/artifact/org.projectlombok/lombok
+    implementation 'org.projectlombok:lombok:1.18.36'
+
+    // https://mvnrepository.com/artifact/io.cucumber/cucumber-java
+    implementation 'io.cucumber:cucumber-java:7.21.1'
+    annotationProcessor 'io.cucumber:cucumber-java:7.21.1'
+
+    // https://mvnrepository.com/artifact/io.cucumber/cucumber-junit
+    testImplementation 'io.cucumber:cucumber-junit:7.21.1'
+
+    // https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.12.0'
+
+    // https://mvnrepository.com/artifact/com.jayway.jsonpath/json-path
+    implementation 'com.jayway.jsonpath:json-path:2.9.0'
+
+    // https://mvnrepository.com/artifact/org.postgresql/postgresql
+    implementation 'org.postgresql:postgresql:42.7.5'
+
+    // https://mvnrepository.com/artifact/org.assertj/assertj-core
+    testImplementation 'org.assertj:assertj-core:4.0.0-M1'
+
+    // https://mvnrepository.com/artifact/org.json/json
+    implementation 'org.json:json:20250107'
+
+    // https://mvnrepository.com/artifact/org.apache.poi/poi
+    testImplementation 'org.apache.poi:poi:5.4.0'
+
+    // https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml
+    testImplementation 'org.apache.poi:poi-ooxml:5.4.0'
+}
+
+serenity {
+    reports = ["single-page-html"]
+}
+
+//test {
+//    useJUnitPlatform()
+//}
+
+test {
+    testLogging.showStandardStreams = true
+}
+gradle.startParameter.continueOnFailure = true
+
+test.finalizedBy(aggregate)

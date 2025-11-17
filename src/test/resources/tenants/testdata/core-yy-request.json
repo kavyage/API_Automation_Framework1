@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "payloadID": [
+      "xxxxx"
+    ],
+    "timestamp": [
+      "xxxxx"
+    ],
+    "Testyytate": [
+      "WA"
+    ],
+    "processingMode": [
+      "RealTime"
+    ],
+    "senderID": [
+      "HospitalA"
+    ],
+    "receiverID": [
+      "PayerB"
+    ]
+  },
+  "data": {
+    "X12_837_xxxxxx": [
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ]
+  }
+}
